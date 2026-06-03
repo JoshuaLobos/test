@@ -1,3 +1,4 @@
+print ("Hola mundo")
 notas = []
 suma = 0
 for i in range(5):
